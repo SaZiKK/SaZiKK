@@ -31,15 +31,15 @@ Here are some ideas to get you started:
 <!--START_SECTION:waka-->
 
 ```txt
-From: 07 November 2026 - To: 07 December 2026
+From: 08 November 2026 - To: 08 December 2026
 
 Total Time: 3 hrs 56 mins
 
-Markdown   1 hr 56 mins          ██████████▒░░░░░░░░░░░░░░   41.08 %
-Python     1 hr 14 mins          ██████▓░░░░░░░░░░░░░░░░░░   26.18 %
-Other      48 mins               ████▒░░░░░░░░░░░░░░░░░░░░   16.89 %
-C++        36 mins               ███▒░░░░░░░░░░░░░░░░░░░░░   12.81 %
-Bash       5 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.91 %
+Other      4 hrs 59 mins         ██████████████░░░░░░░░░░░   55.86 %
+Markdown   1 hr 56 mins          █████▒░░░░░░░░░░░░░░░░░░░   21.82 %
+Python     1 hr 14 mins          ███▒░░░░░░░░░░░░░░░░░░░░░   13.91 %
+C++        36 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.80 %
+Bash       5 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.01 %
 ```
 
 <!--END_SECTION:waka-->
